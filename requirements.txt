@@ -1,2 +1,28 @@
+# Core PDF Processing
+pypdf>=3.0.0
+PyMuPDF>=1.23.0  # fitz - for image extraction from PDFs
+
+# OCR - Text extraction from images
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# Web Interface
 streamlit>=1.28.0
-PyMuPDF>=1.23.0
+
+# Utilities
+numpy>=1.24.0
+
+# Note: You also need to install Tesseract OCR separately:
+# 
+# Ubuntu/Debian:
+#   sudo apt-get install tesseract-ocr
+#
+# macOS:
+#   brew install tesseract
+#
+# Windows:
+#   Download from: https://github.com/UB-Mannheim/tesseract/wiki
+#
+# For additional languages:
+#   sudo apt-get install tesseract-ocr-[lang]
+#   Example: tesseract-ocr-spa for Spanish

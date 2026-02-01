@@ -1,0 +1,135 @@
+[
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "5 15263005AA SEAT INLET VALVE 31A0101201 3",
+    "line": 15
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "7 15263007AA GUIDE EXHAUST VALVE 31N0100800 3",
+    "line": 17
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "8 15263008AA GUIDE INLET VALVE 31N0102300 3",
+    "line": 18
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "16 15263014AA VALVE INLET 31N0401300 3",
+    "line": 26
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "17 15263015AA VALVE EXHAUST 31N0401400 3",
+    "line": 27
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "18 15263016AA SPRING VALVE 31N0401500 6",
+    "line": 28
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "19 15263017AA RETAINER VALVE STEM MM43330601 6",
+    "line": 29
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "20 15263018AA VALVE LOCK SPRING 30N0400500 12",
+    "line": 30
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "21 15263019AA SEAL VALVE STEM MD115472 6",
+    "line": 31
+  },
+  {
+    "page": 13,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "22 15263020AA CAP VALVE STEM 31A0400700 6",
+    "line": 32
+  },
+  {
+    "page": 21,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "8 15267006AA VALVE ASSY. RELIEF 31N3600010 1",
+    "line": 17
+  },
+  {
+    "page": 49,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "14 15037016AA AIR VALVE ASSY-REAR 2",
+    "line": 31
+  },
+  {
+    "page": 73,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "5 15056018AA AIR VALVE ASSY-FRONT 2",
+    "line": 22
+  },
+  {
+    "page": 81,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "2 15042002AA KIT RELIEF VALVE 1",
+    "line": 16
+  },
+  {
+    "page": 84,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "CONTROL VALVE AND LEVER ASSEMBLY",
+    "line": 5
+  },
+  {
+    "page": 85,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "CONTROL VALVE AND LEVER ASSEMBLY",
+    "line": 5
+  },
+  {
+    "page": 85,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "1 15044001AA CONTROL VALVE ASSY. 1",
+    "line": 15
+  },
+  {
+    "page": 97,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "37 20102053AA FLOAT VALVE GASKET 1",
+    "line": 51
+  },
+  {
+    "page": 97,
+    "source": "digital",
+    "match": "VALVE",
+    "context": "38 15085017AA FLOAT VALVE 1",
+    "line": 52
+  }
+]
